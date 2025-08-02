@@ -1,0 +1,214 @@
+:root{
+--Light-red: hsl(0, 100%, 67%);
+--Orangey-yellow: hsl(39, 100%, 56%);
+--Green-teal: hsl(166, 100%, 37%);
+--Cobalt-blue: hsl(234, 85%, 45%);
+/* gredient */
+--Light-slate-blue-background: hsl(252, 100%, 67%);
+--Light-royal-blue-background: hsl(241, 81%, 54%);
+--Violet-blue-circle: hsla(256, 72%, 46%, 1);
+--Persian-blue-circle: hsla(241, 72%, 46%, 0);
+}
+@font-face {
+    font-family: 'Hanken';
+    src: url(assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+}
+*{
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Hanken;
+}
+
+/* mobile first design */
+.container{
+    width: clamp(344px,100vw,732px);
+    height: 100vh;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    background-color: hsl(0, 0%, 100%);
+}
+/* start result */
+.result{
+    background-image: linear-gradient(to top, #302be9,#6a41fd);
+    border-radius: 0px 0px 2rem 2rem;
+    height: 44.5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column wrap;
+    box-shadow: 0px 5px 15px 10px #e5ecfe;
+}
+.fig{
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom,#4b25d0,#4835f1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column wrap;
+}
+
+.fig p:first-child{
+    font-size: 48px;
+    color: #fff;
+    margin: 0;
+    font-weight: bolder;
+}
+.fig p:last-child{
+    color: hsl(241, 100%, 89%);
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.result>p:first-child{
+    color: hsl(241, 100%, 89%);
+}
+.result>p:nth-of-type(2){
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+.result>p:last-of-type{
+    width: clamp(200px,60%,100%);
+    color:hsl(241, 100%, 89%) ;
+    margin-bottom: 16px;
+    margin-top: 0px;
+} 
+/* summary */
+.summary{
+    width: 100%;
+    height: 55.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px
+}
+.summary > p:first-child{
+    align-self: flex-start;
+    font-size: 20px;
+    font-weight: 600;
+}
+.component{
+    width: 100%;
+    padding: 16px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 16px;
+    background-color: #f4f4fe;
+    margin-bottom: 1rem;
+}
+img{
+    margin: 0;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+.compocolor1 span{
+    color: var(--Light-red);
+}
+.compocolor2 span{
+    color: var(--Orangey-yellow);
+}
+.compocolor3 span{
+    color: var(--Green-teal);
+}
+.compocolor4 span{
+    color: var(--Cobalt-blue);
+}
+.component p{
+    margin: 0;
+}
+.component > p > span{
+    color: #a2a0a2;
+}
+button{
+    border: 0;
+    background-color: #303b59;
+    border-radius: 16px;
+    width: 70%;
+    padding: 10px;
+    color: white;
+    margin-bottom: 10px;
+}
+/* start button hover */
+button:hover{
+    background-image: linear-gradient(to top,hsl(241, 81%, 54%),hsl(252, 100%, 67%));  
+}
+/* end button hover */
+/* button clicked */
+button:active{
+    background-image: linear-gradient(to top,#303b59);
+}
+@media (min-width: 740px){
+    body{
+        background-color: #ecf2ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .attribution{
+        position: absolute;
+        top: 90%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+    .container{
+        height: 512px;
+        flex-flow: row wrap;
+        border-radius: 24px;
+    }
+    .result{
+        height: 100%;
+        width: 50%;
+        border-radius: 24px;
+    }
+    .result>p{
+        text-align: center;
+    }
+    .result>p:first-child{
+        font-size: 24px;
+        margin-top: -30px;
+    }
+    .result>p:nth-of-type(2){
+        font-size: 30px;
+    }
+    .summary{
+        height: 100%;
+        width: 50%;
+    }
+    .summary > p:first-of-type{
+        margin-top: 0px;
+        font-size: 24px;
+    }
+    .summary .component:not(:last-child){
+        margin-bottom: 30px;
+    }
+    .fig{
+        width: 200px;
+        height: 200px;
+        margin-bottom: 20px;
+    }
+    .fig>p:first-child{
+        font-size: 80px;
+    }
+    button{
+        margin: 1rem;
+        margin-top: 0px;
+        width: 80%;
+        border-radius: 30px;
+        font-size: 20px;
+    }
+}
